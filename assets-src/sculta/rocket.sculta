@@ -1,0 +1,11 @@
+# MISSILE.EXE main rocket - low-poly hard-surface. Units are metres.
+# Source of truth for the model shape; assets/models/rocket.glb is generated
+# by tools/make_rocket_glb.py until the Sculta binary is wired into CI.
+body = cyl(0.34, 1.5, segs=18, at=(0, 0, 0.75)) | mat("hull", color=(0.91, 1.0, 0.97), metallic=0.15, roughness=0.45)
+nose = cyl(0.12, 0.62, segs=18, at=(0, 0, 1.81)) | mat("nose", color=(1.0, 0.48, 0.1), metallic=0.1, roughness=0.5)
+collar = cyl(0.37, 0.16, segs=18, at=(0, 0, 0.08)) | mat("dark", color=(0.07, 0.19, 0.23), metallic=0.3, roughness=0.6)
+window = sphere(0.16, segs=16, at=(0, -0.28, 1.12)) | mat("glass", color=(0.1, 0.84, 0.94), emissive=(0.02, 0.29, 0.36), roughness=0.15)
+fin_top = box(0.08, 0.62, 0.66, at=(0, 0.48, 0.32)) | mat("fin", color=(0.1, 0.94, 0.78), emissive=(0.04, 0.36, 0.29), roughness=0.5)
+fin_left = box(0.62, 0.08, 0.66, at=(-0.48, 0, 0.32)) | mat("fin", color=(0.1, 0.94, 0.78), emissive=(0.04, 0.36, 0.29), roughness=0.5)
+fin_right = box(0.62, 0.08, 0.66, at=(0.48, 0, 0.32)) | mat("fin", color=(0.1, 0.94, 0.78), emissive=(0.04, 0.36, 0.29), roughness=0.5)
+stripe = cyl(0.355, 0.14, segs=18, at=(0, 0, 1.42)) | mat("nose", color=(1.0, 0.48, 0.1), metallic=0.1, roughness=0.5)
