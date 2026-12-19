@@ -9,10 +9,12 @@ levels, UI, and music are made for this project.
 
 ## Status
 
-- **M0 foundation**: Godot 4.7.2 project, terminal/neon foundation scene,
-  Sculta-shaped rocket GLB, GitHub Actions Android APK build.
-- Next: **M1** — one greybox level with touch steering, camera follow,
-  target, timer, and instant restart.
+- **M0 foundation** (done): Godot 4.7.2 project, terminal/neon scene,
+  rocket GLB, GitHub Actions Android APK build proven green.
+- **M1 greybox flight**: one obstacle course, touch joystick steering
+  (camera-relative), chase camera, target ring, timer, instant restart
+  on crash. Tap to launch, drag to steer, hit the orange target.
+- Next: **M2** — boost + drag chute abilities and basic style points.
 
 See `docs/SPEC.md` for the game specification and `docs/WORKFLOW.md` for the
 development workflow (Indonesian).
