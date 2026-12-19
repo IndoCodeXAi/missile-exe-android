@@ -21,3 +21,5 @@ keystore*.txt
 .vscode/
 .idea/
 __pycache__/
+
+.secrets/
