@@ -1,0 +1,23 @@
+# Godot
+.godot/
+export.cfg
+*.translation
+
+# Generated models (regenerated in CI from tools/)
+assets/models/*.glb
+
+# Builds
+build/
+*.apk
+*.aab
+
+# Signing secrets - never commit
+*.keystore
+*.jks
+keystore*.txt
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
