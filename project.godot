@@ -1,0 +1,32 @@
+; Engine configuration file.
+; MISSILE.EXE - arcade 3D physics flight time-attack for Android.
+
+config_version=5
+
+[application]
+
+config/name="MISSILE.EXE"
+run/main_scene="res://scenes/main/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/description="Launch a cartoon rocket, thread it through neon obstacle courses, and hit the target as fast and stylishly as you can."
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation="landscape"
+
+[physics]
+
+3d/default_gravity=9.8
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.015, 0.03, 0.035, 1)
+anti_aliasing/quality/msaa_3d=1
